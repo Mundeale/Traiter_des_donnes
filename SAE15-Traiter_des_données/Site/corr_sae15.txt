@@ -1,0 +1,21 @@
+def incIndex(start, end):
+	assert isinstance (start, int) and start>0
+	assert isinstance (end, int)
+	return ((end-start)/start)
+
+def getTopDynCity(filename):
+	file=open(filename, 'r')
+	csvreader=csv.DictReader(file)
+	maxIncIndex=0
+	dynCity=dict()
+	for row in csvreader:
+		try:
+			index= incIndex(int(row['hab 1999'),int(row['hab 2012']
+			if (index>maxIncIndex):
+			maxIncIndex=index
+			dynCity = row
+		except:
+			continue
+
+return(dynCity, maxIncIndex)
+		
