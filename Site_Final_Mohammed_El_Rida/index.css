@@ -1,0 +1,52 @@
+html { font-family: 'Chau Philomene One', sans-serif; } h1 { font-size: 40px; text-align:center;  border-top: 20px solid #00000000; border-bottom: 30px solid #00000000; background: rgba(0, 0, 0, 0.151); color: orange; }.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}.divider_projet {
+    width: 910px;
+    margin: 5px auto;
+    border: 2px solid white;
+             
+}.divider_projet_2 {
+    width: 555px;
+    margin: 0 auto;
+    border: 2px solid white;
+             
+}.container_primaire {
+            margin-left: auto; /* Centre à gauche */
+            margin-right: auto; /* Centre à droite */
+            margin-bottom: 1%;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;  /* Espace entre les conteneurs */
+            position: relative;
+            width: 98%; /* Prend toute la largeur disponible */;
+            height: 72vh;  /* La hauteur s'ajuste au contenu */
+            max-height: 72vh;
+        }.container {
+            color: white;
+            margin-left: auto; /* Centre à gauche */
+            margin-right: auto; /* Centre à droite */
+            margin-bottom: auto; /* Centre horizontalement */
+            padding: 10px;
+            flex: 0 0 68%; /* Prend 68% de l'espace disponible */
+            box-shadow: 0 0 10px rgb(236 236 236);
+            position: relative;
+            height: 69vh;
+            max-height: 69vh;
+        }.container_2 {
+            color: white;
+            margin-left: auto; /* Centre à gauche */
+            margin-right: auto; /* Centre à droite */
+            margin-bottom: auto; /* Centre horizontalement */
+            padding: 10px;
+            flex: 0 0 28%; /* Prend 30% de l'espace disponible */
+            box-shadow: 0 0 10px rgb(236 236 236);
+            position: relative;
+            height: 69vh;
+            max-height: 69vh;
+        }h2 { text-align:center; }#tableau {  overflow:scroll; width: 70%; height: 57vh; max-height: 57vh;  float:left; } thead > tr {  background-color:rgba(0, 0, 0, 0.151); ; color:white; } table { border-collapse: collapse; }#tableau_2 {  overflow:scroll; width: 70%; height: 57vh; max-height: 57vh;  float:left; } thead > tr {  background-color:rgba(0, 0, 0, 0.151); ; color:white; } table { border-collapse: collapse;}thead th { position: sticky; top: 0; background-color:rgba(0, 0, 0, 0.151); color:white; border-color: grey; } table tbody tr:nth-child(even) { background-color: #DCDCDC; }h3 { text-align:center; font-weight:bold; } p { visibility: hidden; } 
